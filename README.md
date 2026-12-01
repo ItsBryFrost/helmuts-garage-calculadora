@@ -1,6 +1,6 @@
-# Calculadora — Mecânica Helmut's Garage
+# Calculadora — Mecânica Auto Body Shop
 
-Calculadora de preços e ordem de serviço da Helmut's Garage.
+Calculadora de preços e ordem de serviço da Auto Body Shop.
 Selecione as peças e serviços, escolha o desconto, preencha o Passaporte / ID e copie a ordem.
 
 ## Como alterar preços

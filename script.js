@@ -1,6 +1,6 @@
 // ================= CONFIGURAÇÃO =================
 
-const LOJA = "HELMUT'S GARAGE";
+const LOJA = "AUTO BODY SHOP";
 const DESCONTOS = [0, 5, 10, 15, 20, 25];
 
 // Recursos experimentais (temporários) — ver NOTAS-EXPERIMENTAIS.md.

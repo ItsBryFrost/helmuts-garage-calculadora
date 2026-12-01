@@ -3,26 +3,26 @@
 /* ---------- Cores (modo claro) ---------- */
 :root {
   color-scheme: light;
-  --brown: #996127;
-  --brown-dark: #7e4d20;
-  --brand-accent: #b6814a;
-  --header: #4b535b;
-  --bg: #f2f4f4;
-  --bg-glow: rgba(255,255,255,.7);
+  --brown: #c8102e;
+  --brown-dark: #9b0c23;
+  --brand-accent: #e3262f;
+  --header: #0d0d0d;
+  --bg: #f3f3f3;
+  --bg-glow: rgba(255,255,255,.8);
   --surface: #ffffff;
   --surface-alt: #fafafa;
-  --selected-bg: #fffaf4;
-  --text: #27313a;
-  --text-soft: #555e64;
-  --muted: #7b8388;
-  --border: #e1e1e1;
-  --hover-border: #cfb79c;
-  --focus-border: #b98a59;
-  --check-border: #d4d8db;
-  --copy-bg: #e8eef5;   --copy-fg: #5e6872;
+  --selected-bg: #fff2f3;
+  --text: #161616;
+  --text-soft: #474747;
+  --muted: #767676;
+  --border: #e0e0e0;
+  --hover-border: #e9a2aa;
+  --focus-border: #d6303f;
+  --check-border: #d4d4d4;
+  --copy-bg: #ececec;   --copy-fg: #333333;
   --clear-bg: #fde6e3;  --clear-fg: #b4332d;
-  --history-bg: #f1ece5; --history-fg: #7e4d20;
-  --toast-bg: #30383f;
+  --history-bg: #f7e3e5; --history-fg: #9b0c23;
+  --toast-bg: #111111;
   --shadow: rgba(0,0,0,.07);
   --overlay: rgba(30,35,40,.45);
   --watermark: .035;
@@ -32,25 +32,25 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --brown: #c98a4b;
-    --brand-accent: #d29a5e;
-    --header: #1b1f23;
-    --bg: #121518;
+    --brown: #e5333f;
+    --brand-accent: #ff3b47;
+    --header: #000000;
+    --bg: #0b0b0b;
     --bg-glow: rgba(255,255,255,.03);
-    --surface: #1e2328;
-    --surface-alt: #191d21;
-    --selected-bg: #2a231c;
-    --text: #e4e7ea;
-    --text-soft: #c2c8cd;
-    --muted: #949ea6;
-    --border: #333a41;
-    --hover-border: #6b5236;
-    --focus-border: #c98a4b;
-    --check-border: #4a525a;
-    --copy-bg: #2a3340;   --copy-fg: #c3cdd8;
-    --clear-bg: #3b2422;  --clear-fg: #f0938c;
-    --history-bg: #33291f; --history-fg: #dcae7a;
-    --toast-bg: #3a4249;
+    --surface: #171717;
+    --surface-alt: #121212;
+    --selected-bg: #2a1215;
+    --text: #f2f2f2;
+    --text-soft: #cfcfcf;
+    --muted: #9a9a9a;
+    --border: #2e2e2e;
+    --hover-border: #6e2329;
+    --focus-border: #e5333f;
+    --check-border: #444444;
+    --copy-bg: #262626;   --copy-fg: #dddddd;
+    --clear-bg: #3a1a1c;  --clear-fg: #ff8a90;
+    --history-bg: #2c1517; --history-fg: #ff8a90;
+    --toast-bg: #222222;
     --shadow: rgba(0,0,0,.35);
     --overlay: rgba(0,0,0,.6);
     --watermark: .05;
@@ -58,25 +58,25 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --brown: #c98a4b;
-  --brand-accent: #d29a5e;
-  --header: #1b1f23;
-  --bg: #121518;
+  --brown: #e5333f;
+  --brand-accent: #ff3b47;
+  --header: #000000;
+  --bg: #0b0b0b;
   --bg-glow: rgba(255,255,255,.03);
-  --surface: #1e2328;
-  --surface-alt: #191d21;
-  --selected-bg: #2a231c;
-  --text: #e4e7ea;
-  --text-soft: #c2c8cd;
-  --muted: #949ea6;
-  --border: #333a41;
-  --hover-border: #6b5236;
-  --focus-border: #c98a4b;
-  --check-border: #4a525a;
-  --copy-bg: #2a3340;   --copy-fg: #c3cdd8;
-  --clear-bg: #3b2422;  --clear-fg: #f0938c;
-  --history-bg: #33291f; --history-fg: #dcae7a;
-  --toast-bg: #3a4249;
+  --surface: #171717;
+  --surface-alt: #121212;
+  --selected-bg: #2a1215;
+  --text: #f2f2f2;
+  --text-soft: #cfcfcf;
+  --muted: #9a9a9a;
+  --border: #2e2e2e;
+  --hover-border: #6e2329;
+  --focus-border: #e5333f;
+  --check-border: #444444;
+  --copy-bg: #262626;   --copy-fg: #dddddd;
+  --clear-bg: #3a1a1c;  --clear-fg: #ff8a90;
+  --history-bg: #2c1517; --history-fg: #ff8a90;
+  --toast-bg: #222222;
   --shadow: rgba(0,0,0,.35);
   --overlay: rgba(0,0,0,.6);
   --watermark: .05;
@@ -424,7 +424,7 @@ body::before {
 .copy { background: var(--copy-bg); color: var(--copy-fg); }
 .clear { background: var(--clear-bg); color: var(--clear-fg); }
 .history { background: var(--history-bg); color: var(--history-fg); }
-.save { background: #996127; color: #fff; box-shadow: 0 2px 4px rgba(126,77,32,.2); }
+.save { background: var(--brown); color: #fff; box-shadow: 0 2px 4px rgba(155,12,35,.25); }
 .btn:hover { filter: brightness(.95); }
 
 /* ---------- Histórico (experimental) ---------- */
