@@ -76,6 +76,7 @@ const CATEGORIAS = [
   pecasClasse("C", { freioSuspensao: 345, ecu: 600, filtro: 600, escape: 330, coletor: 175, combustivel: 175, turbo: 450, intercooler: 345, embreagem: 345 }),
   pecasClasse("B", { freioSuspensao: 400, ecu: 830, filtro: 830, escape: 450, coletor: 220, combustivel: 220, turbo: 590, intercooler: 450, embreagem: 450 }),
   pecasClasse("A", { freioSuspensao: 830, ecu: 1560, filtro: 1560, escape: 900, coletor: 430, combustivel: 440, turbo: 1080, intercooler: 900, embreagem: 900 }),
+  pecasClasse("S1", { freioSuspensao: 2240, ecu: 4220, filtro: 4220, escape: 2430, coletor: 1160, combustivel: 1190, turbo: 2920, intercooler: 2430, embreagem: 2430 }),
   {
     nome: "REPAROS PEÇAS",
     itens: [
@@ -204,6 +205,10 @@ const RECEITAS = {
   // Peças Classe A (materiais ainda não informados)
   "a-freio": null, "a-suspensao": null, "a-ecu": null, "a-filtro": null, "a-escape": null,
   "a-coletor": null, "a-combustivel": null, "a-turbo": null, "a-intercooler": null, "a-embreagem": null,
+
+  // Peças Classe S1 (materiais ainda não informados)
+  "s1-freio": null, "s1-suspensao": null, "s1-ecu": null, "s1-filtro": null, "s1-escape": null,
+  "s1-coletor": null, "s1-combustivel": null, "s1-turbo": null, "s1-intercooler": null, "s1-embreagem": null,
 
   // Reparos Peças
   "rep-freio": { sucata: 3, borracha: 2 },
