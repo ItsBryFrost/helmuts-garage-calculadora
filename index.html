@@ -4,7 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Calculadora Auto Body Shop</title>
-  <link rel="stylesheet" href="styles.css?v=3.7.1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&display=swap">
+  <link rel="stylesheet" href="styles.css?v=3.8">
   <script>
     // Aplica o tema salvo antes de desenhar a página (evita piscar branco).
     try {
@@ -15,16 +18,18 @@
 </head>
 <body>
   <header class="top-header">
-    <div class="brand"><span class="wrench">🔧</span> MECÂNICA <span>AUTO BODY SHOP</span></div>
-    <button id="themeBtn" class="theme-btn" aria-label="Alternar modo escuro" title="Alternar modo escuro">🌙</button>
+    <div class="top-header-inner">
+      <div class="brand"><span class="brand-plate">Mecânica</span><span class="brand-name">Auto Body Shop</span></div>
+      <button id="themeBtn" class="theme-btn" aria-label="Alternar modo escuro" title="Alternar modo escuro">🌙</button>
+    </div>
   </header>
 
-  <nav class="tabs" id="tabs"></nav>
+  <nav class="tabs" aria-label="Categorias"><div class="tabs-inner" id="tabs"></div></nav>
 
   <main class="main">
     <div class="search-wrap">
-      <span>🔍</span>
-      <input id="search" type="search" placeholder="Digite para buscar uma peça ou serviço em todas as categorias...">
+      <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="search" type="search" placeholder="Buscar peça ou serviço em todas as categorias">
     </div>
 
     <section id="items" class="items-grid"></section>
@@ -36,21 +41,21 @@
 
   <footer class="footer">
     <div class="total-block">
-      <small>TOTAL COM DESCONTO</small>
+      <small>Total com desconto</small>
       <strong id="total">$0</strong>
       <span id="subtotal" class="subtotal"></span>
     </div>
 
     <select id="discount" aria-label="Desconto"></select>
 
-    <input id="clientName" type="text" placeholder="Nome do Cliente (Opcional)">
-    <input id="passport" type="text" placeholder="Passaporte / ID (Obrigatório)">
+    <input id="clientName" type="text" placeholder="Nome do cliente (opcional)" aria-label="Nome do cliente">
+    <input id="passport" type="text" placeholder="Passaporte / ID (obrigatório)" aria-label="Passaporte ou ID">
 
     <div class="footer-actions">
-      <button id="copyBtn" class="btn copy">COPIAR</button>
-      <button id="clearBtn" class="btn clear">LIMPAR</button>
-      <button id="historyBtn" class="btn history hidden">HISTÓRICO</button>
-      <button id="saveBtn" class="btn save">SALVAR ORDEM</button>
+      <button id="copyBtn" class="btn copy">Copiar</button>
+      <button id="clearBtn" class="btn clear">Limpar</button>
+      <button id="historyBtn" class="btn history hidden">Histórico</button>
+      <button id="saveBtn" class="btn save">Salvar ordem</button>
     </div>
   </footer>
 
@@ -66,6 +71,6 @@
   </div>
 
   <div id="toast" class="toast"></div>
-  <script src="script.js?v=3.7.1"></script>
+  <script src="script.js?v=3.8"></script>
 </body>
 </html>

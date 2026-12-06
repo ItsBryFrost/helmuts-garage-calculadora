@@ -309,7 +309,7 @@ function renderMateriais() {
   el.innerHTML = "";
   const titulo = document.createElement("span");
   titulo.className = "materials-title";
-  titulo.textContent = "MATERIAIS";
+  titulo.textContent = "Materiais";
   el.appendChild(titulo);
 
   MATERIAIS.forEach(m => {
@@ -417,7 +417,7 @@ function criarCard(item, categoria, buscando) {
     sub.textContent = [...notasFixas, "indisponível no momento"].join(" · ");
     const tag = document.createElement("span");
     tag.className = "soon";
-    tag.textContent = "EM BREVE";
+    tag.textContent = "Em breve";
     card.appendChild(tag);
     return { card, sync: () => {} };
   }
@@ -686,7 +686,7 @@ function renderHistorico() {
 
     const abrir = document.createElement("button");
     abrir.className = "btn copy";
-    abrir.textContent = "ABRIR";
+    abrir.textContent = "Abrir";
     abrir.onclick = () => {
       limpar();
       o.selecao.forEach(([id, s]) => ITENS.has(id) && selecao.set(id, s));
@@ -700,7 +700,7 @@ function renderHistorico() {
 
     const excluir = document.createElement("button");
     excluir.className = "btn clear";
-    excluir.textContent = "EXCLUIR";
+    excluir.textContent = "Excluir";
     excluir.onclick = () => {
       if (!confirm("Excluir esta ordem do histórico?")) return;
       gravarHistorico(lerHistorico().filter(x => x.id !== o.id));
@@ -754,7 +754,7 @@ atualizarBotaoTema();
 DESCONTOS.forEach(d => {
   const opt = document.createElement("option");
   opt.value = d;
-  opt.textContent = d ? `${d}%` : "Sem Desconto";
+  opt.textContent = d ? `${d}%` : "Sem desconto";
   discountEl.appendChild(opt);
 });
 
